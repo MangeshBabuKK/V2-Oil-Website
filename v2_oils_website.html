@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#d96812">
+<title>V2 Oils | Gingelly Oil</title>
+<style>
+:root{--green:#173d2a;--green2:#28613d;--gold:#e8b94f;--cream:#fff9e9;--ink:#243126}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fffdf7}
+header{background:var(--green);color:white;padding:17px 5%;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{font-size:27px;font-weight:800;letter-spacing:1px}.logo span{color:var(--gold)}
+header a{color:white;text-decoration:none;font-weight:700}
+.hero{padding:55px 6%;background:linear-gradient(110deg,#f7e9c7,#fff9e9 60%,#e6efdf);display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.04;margin:0 0 15px;color:var(--green)}
+.hero p{font-size:18px;line-height:1.6;max-width:570px}.tag{display:inline-block;background:var(--green);color:white;padding:9px 14px;border-radius:30px;font-weight:bold;font-size:13px}
+.hero-image{width:100%;height:300px;object-fit:contain;border-radius:18px;background:#ffffff99}
+section{padding:42px 6%}.section-title{text-align:center;color:var(--green);font-size:30px;margin:0 0 8px}.sub{text-align:center;color:#667267;margin:0 0 28px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:white;border:1px solid #e8e6da;border-radius:17px;padding:18px;box-shadow:0 5px 18px #173d2a0c}
+.card img{width:100%;height:155px;object-fit:contain;background:#fbf8ef;border-radius:12px}
+.card h3{margin:14px 0 5px;color:var(--green);font-size:19px}.price{font-size:22px;font-weight:800;color:#a66b08;margin:7px 0 14px}
+.qty{display:flex;align-items:center;gap:14px;margin:12px 0 15px}.qty button{width:36px;height:36px;border:0;border-radius:10px;background:#e9f0e7;color:var(--green);font-size:22px;font-weight:bold;cursor:pointer}.qty strong{min-width:20px;text-align:center;font-size:18px}
+.order{width:100%;padding:13px;border:0;border-radius:10px;background:#16834a;color:white;font-size:16px;font-weight:800;cursor:pointer}.order:hover{background:#10683a}
+.note{text-align:center;margin-top:18px;color:#69766a;font-size:13px}
+.features{background:var(--green);color:white;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;text-align:center;padding:28px 6%}.feature{padding:10px}.feature b{display:block;color:var(--gold);font-size:18px;margin-bottom:6px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.gallery figure{margin:0;background:white;border-radius:14px;padding:10px;border:1px solid #e8e6da}.gallery img{width:100%;height:190px;object-fit:cover;border-radius:9px}.gallery figcaption{padding:9px 3px 2px;font-weight:bold;color:var(--green)}
+.manage{background:#f3f5ed;border-radius:16px;padding:20px;margin-top:25px}.manage h3{margin-top:0;color:var(--green)}.upload-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}.upload-grid label{display:block;font-size:14px;font-weight:bold;margin-bottom:6px}.upload-grid input{width:100%;font-size:13px}
+footer{background:#102b1d;color:white;padding:30px 6%;text-align:center;line-height:1.8}footer strong{color:var(--gold)}footer a{color:white}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding-top:38px}.hero-image{height:220px}header{justify-content:center;text-align:center}}
+
+/* Warm golden-oil colour theme */
+:root{--green:#8a3b12;--green2:#b95716;--gold:#ffd34e;--cream:#fff3cf;--ink:#4a2a12}
+body{color:var(--ink);background:#fffaf0}
+header{background:linear-gradient(100deg,#a8440d,#e87516);color:#fff}
+.logo span{color:#ffe078}
+.hero{background:radial-gradient(circle at 85% 25%,#ffe08a 0,transparent 32%),linear-gradient(110deg,#fff0b8,#fff8e5 58%,#ffd18a)}
+.hero h1,.section-title,.card h3,.gallery figcaption,.manage h3{color:#963e0b}
+.tag{background:#d85b12;color:#fff8e8}
+.card{border-color:#f1d6a3;box-shadow:0 6px 20px #a84b1214;background:#fffefa}
+.card img{background:#fff4d9}
+.price{color:#d65b0b}
+.qty button{background:#ffedbd;color:#963e0b;border:1px solid #f5d18a}
+.order{background:linear-gradient(100deg,#e75c0b,#f39a12);color:#fff}
+.order:hover{background:linear-gradient(100deg,#c94b08,#df7908)}
+.note{color:#8c6744}
+.features{background:linear-gradient(100deg,#a9430d,#d96812);color:#fffaf0}
+.feature b,footer strong{color:#ffe078}
+.gallery figure{border-color:#f0d5a2;background:#fffefa}
+.manage{background:#fff0c9;border:1px solid #f2d08b}
+footer{background:linear-gradient(110deg,#7c300b,#b64a0c);color:#fff8e8}
+footer a{color:#ffe078}
+#products .card[style],#products .card{background-color:#fffefa}
+@media(max-width:700px){.hero{background:linear-gradient(150deg,#ffe39a,#fff4d6)}}
+
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">V2 <span>OILS</span></div>
+  <a href="#products">Order Now ↓</a>
+</header>
+<main>
+  <div class="hero">
+    <div>
+      <span class="tag">FSSAI APPROVED • LICENCE 12425012001722</span>
+      <h1>Goodness in every drop.</h1>
+      <p>Bring home the rich taste of V2 Oils. Choose your preferred pack, select the quantity and place your order directly through WhatsApp.</p>
+      <a class="order" style="display:inline-block;width:auto;text-decoration:none;padding:14px 22px" href="#products">Explore Products</a>
+    </div>
+    <img class="hero-image" id="heroImage" src="https://placehold.co/700x420/f7e9c7/173d2a?text=V2+OILS" alt="V2 Oils product display">
+  </div>
+
+  <div class="features">
+    <div class="feature"><b>Quality Assured</b>FSSAI approved</div>
+    <div class="feature"><b>Easy Ordering</b>Order directly on WhatsApp</div>
+    <div class="feature"><b>Multiple Packs</b>Choose the size you need</div>
+  </div>
+
+  <section id="products">
+    <h2 class="section-title">Choose Your V2 Oil</h2>
+    <p class="sub">Select a pack and quantity. The total updates automatically.</p>
+    <div class="products" id="productGrid">
+      <article class="card" data-name="Bottle - 0.5L" data-price="155"><img id="img-bottle05" src="https://placehold.co/500x300/fbf8ef/28613d?text=0.5L+Bottle" alt="0.5 litre bottle"><h3>0.5L Bottle</h3><div class="price">₹155</div><div class="qty"><button aria-label="Decrease" onclick="changeQty(this,-1)">−</button><strong>0</strong><button aria-label="Increase" onclick="changeQty(this,1)">+</button></div></article>
+      <article class="card" data-name="Bottle - 1L" data-price="310"><img id="img-bottle1" src="https://placehold.co/500x300/fbf8ef/28613d?text=1L+Bottle" alt="1 litre bottle"><h3>1L Bottle</h3><div class="price">₹310</div><div class="qty"><button aria-label="Decrease" onclick="changeQty(this,-1)">−</button><strong>0</strong><button aria-label="Increase" onclick="changeQty(this,1)">+</button></div></article>
+      <article class="card" data-name="Bottle - 5L" data-price="1550"><img id="img-bottle5" src="https://placehold.co/500x300/fbf8ef/28613d?text=5L+Bottle" alt="5 litre bottle"><h3>5L Bottle</h3><div class="price">₹1,550</div><div class="qty"><button aria-label="Decrease" onclick="changeQty(this,-1)">−</button><strong>0</strong><button aria-label="Increase" onclick="changeQty(this,1)">+</button></div></article>
+      <article class="card" data-name="Packet - 1L" data-price="310"><img id="img-packet1" src="https://placehold.co/500x300/fbf8ef/28613d?text=1L+Packet" alt="1 litre packet"><h3>1L Packet</h3><div class="price">₹310</div><div class="qty"><button aria-label="Decrease" onclick="changeQty(this,-1)">−</button><strong>0</strong><button aria-label="Increase" onclick="changeQty(this,1)">+</button></div></article>
+      <article class="card" data-name="Packet - 40ml" data-price="10"><img id="img-packet40" src="https://placehold.co/500x300/fbf8ef/28613d?text=40ml+Sachet" alt="40 millilitre sachet"><h3>40ml Sachet</h3><div class="price">₹10</div><div class="qty"><button aria-label="Decrease" onclick="changeQty(this,-1)">−</button><strong>0</strong><button aria-label="Increase" onclick="changeQty(this,1)">+</button></div></article>
+    </div>
+    <div class="card" style="margin-top:22px;text-align:center;background:#f3f7ef">
+      <h3 style="color:#173d2a;margin-top:0">Your Order</h3>
+      <p style="margin:6px 0 15px">Select quantities above, then send all your selected items together.</p>
+      <button class="order" style="max-width:360px" onclick="orderAll()">Order on WhatsApp</button>
+    </div>
+    <p class="note">Bottle pricing: ₹310 per litre. Your selected products will be combined into one WhatsApp order.</p>
+  </section>
+
+  <section style="background:#fff9e9">
+    <h2 class="section-title">Inside V2 Oils</h2>
+    <p class="sub">Product and factory photos can be updated using the image controls below.</p>
+    <div class="gallery">
+      <figure><img id="factory1" src="https://placehold.co/700x420/e9efdf/28613d?text=Factory+Photo+1" alt="Factory photo 1"><figcaption>Our Factory</figcaption></figure>
+      <figure><img id="factory2" src="https://placehold.co/700x420/e9efdf/28613d?text=Factory+Photo+2" alt="Factory photo 2"><figcaption>Production & Packing</figcaption></figure>
+      <figure><img id="factory3" src="https://placehold.co/700x420/e9efdf/28613d?text=V2+Oils" alt="V2 Oils photo"><figcaption>V2 Oils</figcaption></figure>
+    </div>
+    <div class="manage">
+      <h3>Update website images</h3>
+      <p style="font-size:14px">Choose new photos from your device to preview them on this page. To make changes permanent for all visitors, replace the image files on your website hosting with the same image files.</p>
+      <div class="upload-grid">
+        <div><label for="heroUpload">Main banner image</label><input id="heroUpload" type="file" accept="image/*" onchange="preview(this,'heroImage')"></div>
+        <div><label for="b05Upload">0.5L bottle</label><input id="b05Upload" type="file" accept="image/*" onchange="preview(this,'img-bottle05')"></div>
+        <div><label for="b1Upload">1L bottle</label><input id="b1Upload" type="file" accept="image/*" onchange="preview(this,'img-bottle1')"></div>
+        <div><label for="b5Upload">5L bottle</label><input id="b5Upload" type="file" accept="image/*" onchange="preview(this,'img-bottle5')"></div>
+        <div><label for="p1Upload">1L packet</label><input id="p1Upload" type="file" accept="image/*" onchange="preview(this,'img-packet1')"></div>
+        <div><label for="p40Upload">40ml sachet</label><input id="p40Upload" type="file" accept="image/*" onchange="preview(this,'img-packet40')"></div>
+        <div><label for="f1Upload">Factory photo 1</label><input id="f1Upload" type="file" accept="image/*" onchange="preview(this,'factory1')"></div>
+        <div><label for="f2Upload">Factory photo 2</label><input id="f2Upload" type="file" accept="image/*" onchange="preview(this,'factory2')"></div>
+        <div><label for="f3Upload">Factory photo 3</label><input id="f3Upload" type="file" accept="image/*" onchange="preview(this,'factory3')"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div><strong>V2 OILS</strong></div>
+  <div>FSSAI Approved | Licence No. 12425012001722</div>
+  <div>Primary contact: <a href="tel:+919842287703">+91 98422 87703</a> &nbsp;|&nbsp; Secondary: <a href="tel:+919445287042">+91 94452 87042</a></div>
+  <div style="margin-top:10px">For further details, contact: <strong>+91 98422 87803</strong></div>
+  <div style="font-size:12px;color:#d8e2d8;margin-top:12px">© V2 Oils</div>
+</footer>
+<script>
+const WHATSAPP_ORDER_NUMBER = "919852287703"; // Number specified for order button
+function changeQty(button,delta){
+  const value=button.parentElement.querySelector("strong");
+  value.textContent=Math.max(0,Math.min(99,Number(value.textContent)+delta));
+}
+function orderAll(){
+  const cards=[...document.querySelectorAll("#productGrid .card")];
+  const selected=cards.map(card=>({
+    name:card.dataset.name,
+    price:Number(card.dataset.price),
+    qty:Number(card.querySelector(".qty strong").textContent)
+  })).filter(item=>item.qty>0);
+  if(selected.length===0){alert("Please select at least one product before ordering.");return;}
+  const lines=selected.map(item=>`${item.name} × ${item.qty} = ₹${(item.price*item.qty).toLocaleString("en-IN")}`);
+  const total=selected.reduce((sum,item)=>sum+item.price*item.qty,0);
+  const message=`Hello V2 Oils! I would like to place this order:
+${lines.join("\n")}
+\nGrand Total: ₹${total.toLocaleString("en-IN")}
+Please confirm availability.`;
+  window.open(`https://wa.me/${WHATSAPP_ORDER_NUMBER}?text=${encodeURIComponent(message)}`,"_blank");
+}
+function preview(input,targetId){
+  const file=input.files && input.files[0];
+  if(!file)return;
+  if(!file.type.startsWith("image/")){alert("Please choose an image file.");return;}
+  const reader=new FileReader();
+  reader.onload=()=>document.getElementById(targetId).src=reader.result;
+  reader.readAsDataURL(file);
+}
+</script>
+</body>
+</html>
